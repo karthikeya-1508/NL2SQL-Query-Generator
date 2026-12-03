@@ -1,0 +1,11 @@
+pandas
+streamlit
+sqlalchemy
+mysql-connector-python
+python-dotenv
+langchain
+langchain-google-genai
+langgraph
+sqlglot>=30,<31
+pydantic>=2,<3
+pytest>=9,<10
